@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        android:titleTextColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/hydratedBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hydrated" />
+
+    <Button
+        android:id="@+id/mildBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mild Dehydration" />
+
+    <Button
+        android:id="@+id/severeBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Severe Dehydration" />
+</LinearLayout>

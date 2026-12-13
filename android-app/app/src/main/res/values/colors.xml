@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Brand Colors -->
+    <!-- Muted, professional blue (calm accent) -->
+    <color name="primary_blue">#2F6FED</color>
+    <color name="primary_blue_dark">#1E4FBF</color>
+    <color name="primary_blue_light">#DCE8FF</color>
+    
+    <!-- Secondary Colors -->
+    <!-- Muted teal (used sparingly) -->
+    <color name="secondary_teal">#2C7A7B</color>
+    <color name="secondary_teal_dark">#1F5E5F</color>
+    <color name="secondary_teal_light">#D6F0F0</color>
+    
+    <color name="secondary_orange">#FF9800</color>
+    <color name="secondary_orange_dark">#F57C00</color>
+    <color name="secondary_orange_light">#FFE0B2</color>
+    
+    <!-- Status Colors -->
+    <color name="hydrated_green">#2E7D32</color>
+    <color name="hydrated_green_light">#C8E6C9</color>
+    <color name="dehydrated_orange">#FF9800</color>
+    <color name="dehydrated_orange_light">#FFE0B2</color>
+    <color name="dehydrated_red">#C53030</color>
+    <color name="dehydrated_red_light">#FFCDD2</color>
+    <color name="warning_orange">#B7791F</color>
+    <color name="primary_purple">#9C27B0</color>
+    <color name="divider_color">#E0E0E0</color>
+    
+    <!-- Neutral Colors -->
+    <color name="gray_50">#FAFAFA</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_400">#BDBDBD</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_600">#757575</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_800">#424242</color>
+    <color name="gray_900">#212121</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Background Colors -->
+    <!-- App surfaces -->
+    <color name="bg_app">#F5F7FB</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_alt">#EEF3FA</color>
+    <color name="border_subtle">#DCE3ED</color>
+    <color name="background_primary">@color/bg_app</color>
+    <color name="background_secondary">@color/bg_surface_alt</color>
+    <color name="background_card">#FFFFFF</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_primary">@color/primary_blue</color>
+    <color name="accent_primary_soft">@color/primary_blue_light</color>
+    <color name="accent_support">@color/secondary_teal</color>
+    <color name="accent_purple">#9C27B0</color>
+    <color name="accent_indigo">#3F51B5</color>
+    
+    <!-- Error & Warning -->
+    <color name="error_red">#C53030</color>
+    <color name="warning_amber">#B7791F</color>
+    <color name="success_green">#2E7D32</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="surface_overlay">@color/bg_surface_alt</color>
+    
+    <!-- Button Colors -->
+    <color name="button_primary">@color/primary_blue</color>
+    <color name="button_primary_pressed">@color/primary_blue_dark</color>
+    <color name="button_secondary">@color/bg_surface</color>
+    <color name="button_text_primary">#FFFFFF</color>
+    <color name="button_text_secondary">@color/primary_blue</color>
+    
+    <!-- Enhanced UI Colors -->
+    <color name="error_color">#C53030</color>
+    <color name="success_color">#2E7D32</color>
+    <color name="warning_color">#B7791F</color>
+    <color name="info_color">#1976D2</color>
+    
+    <!-- Chip Colors -->
+    <color name="chip_background_default">#F5F5F5</color>
+    <color name="chip_background_selected">@color/primary_blue</color>
+    <color name="chip_text_default">#424242</color>
+    <color name="chip_text_selected">#FFFFFF</color>
+</resources>

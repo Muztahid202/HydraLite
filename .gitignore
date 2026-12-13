@@ -1,0 +1,33 @@
+# --- Data and generated outputs (never commit participant data) ---
+data/
+outputs/
+*.csv
+*.mp4
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# --- Android / Gradle ---
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# --- Editors / OS ---
+.vscode/
+.DS_Store
+Thumbs.db

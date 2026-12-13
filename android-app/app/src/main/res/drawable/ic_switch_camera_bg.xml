@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Semi-transparent white circle background -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#80FFFFFF"/>
+            <size android:width="56dp" android:height="56dp"/>
+        </shape>
+    </item>
+    <!-- Switch icon -->
+    <item android:top="12dp" android:bottom="12dp" android:left="12dp" android:right="12dp">
+        <vector
+            android:width="32dp"
+            android:height="32dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24">
+            <path
+                android:fillColor="#212121"
+                android:pathData="M20,4v4h-4l0,0c0,0 0,0 0,0l1.83,-1.83C16.74,5.42 15.42,5 14,5c-2.76,0 -5,2.24 -5,5H7c0,-3.87 3.13,-7 7,-7c1.57,0 3.02,0.52 4.19,1.39L20,2V4zM17,14c0,2.76 -2.24,5 -5,5c-1.42,0 -2.74,-0.58 -3.83,-1.52L10,19H6l0,0c0,0 0,0 0,0v-4l1.81,1.81C8.98,17.48 10.43,18 12,18c2.76,0 5,-2.24 5,-5H17z"/>
+        </vector>
+    </item>
+</layer-list>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Dehydration Detector</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    
+    <!-- App specific strings -->
+    <string name="demographic_info">Personal Information</string>
+    <string name="age_required">Age *</string>
+    <string name="gender_required">Sex *</string>
+    <string name="height_optional">Height (Optional)</string>
+    <string name="weight_optional">Weight (Optional)</string>
+    <string name="start_detection">Start Detection</string>
+    <string name="hydrated">Hydrated</string>
+    <string name="dehydrated">Dehydrated</string>
+    <string name="detection_result">Detection Result</string>
+    <string name="place_hand_instruction">Position your hand in the frame</string>
+    <string name="analyzing">Analyzing...</string>
+    <string name="result_hydrated_msg">You are adequately hydrated! Keep up the good hydration habits.</string>
+    <string name="result_dehydrated_msg">You may be dehydrated. Consider drinking more water and monitoring your hydration.</string>
+    <string name="try_again">Try Again</string>
+    <string name="done">Done</string>
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</string>
+
+</resources>
